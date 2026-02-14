@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+    background-color: antiquewhite;
+}
+
+li{
+    list-style: none;
+}
+
+.title {
+    display: flex;
+    padding: 30px;
+    margin: 30px;
+    color: lightseagreen;
+    justify-content: center;
+}
+
+.main-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-image {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 50%;
+}
+
+.profile-info {
+    padding: 20px;
+    margin: 20px;
+}
+
+.footer {
+    font: small;
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+}
